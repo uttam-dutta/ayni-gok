@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#141820"/>
+  <rect x="180" y="120" width="920" height="480" fill="#1c140e"/>
+  <circle cx="640" cy="390" r="90" fill="#e7b56a" opacity="0.85"/>
+  <text x="80" y="80" fill="#f4efe6" font-family="Georgia, serif" font-size="40" font-style="italic">A minute of us</text>
+</svg>
